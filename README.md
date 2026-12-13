@@ -2,116 +2,144 @@
 
 ## 1. Project Overview
 
-This project focuses on analysing fashion retail transaction data through data quality checks, data cleaning, and exploratory data analysis (EDA).
+This project analyses fashion retail transaction data through data quality checks, data cleaning, and exploratory data analysis (EDA) using Python.
 
-The objective is to identify data quality issues, prepare a reliable dataset, analyse sales and profit patterns, and communicate meaningful findings using Python.
+The objective is to identify data quality issues, prepare a reliable dataset, analyse sales and profit patterns, and communicate findings through clear visualisations.
 
-**Note:** The dataset is simulated and should not be interpreted as actual business performance.
+**Dataset note:** This is a simulated dataset. The results demonstrate an analytical workflow and should not be interpreted as actual business performance.
 
 ## 2. Project Objectives
 
-- Identify and handle duplicate records.
-- Check missing values and numerical data quality.
-- Validate dates and financial calculations.
-- Identify and investigate potential outliers.
-- Analyse revenue, profit, products, categories, and payment methods.
-- Generate business insights from the cleaned dataset.
+- Identify and remove exact duplicate records.
+- Check missing values and validate numerical fields.
+- Examine review ratings, dates, and financial consistency.
+- Investigate potential outliers and high-revenue transactions.
+- Explore revenue and profit across categories and products.
+- Analyse payment methods, monthly and yearly trends, and review ratings.
+- Communicate findings with charts and business insights.
 
 ## 3. Tools and Technologies
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas and NumPy
+- Matplotlib and Seaborn
 - Jupyter Notebook
-- VS Code
+- Visual Studio Code
 
 ## 4. Dataset Information
 
-The project uses a simulated fashion retail transaction dataset.
+The project uses a simulated fashion retail transaction dataset with 20,418 original rows and 12 columns.
 
 | File | Description |
 |---|---|
-| `Fashion_Retail_3Years.csv` | Original dataset |
-| `Fashion_Retail_3Years_Cleaned.csv` | Cleaned dataset after duplicate removal |
+| `Fashion_Retail_3Years.csv` | Original transaction dataset |
+| `Fashion_Retail_3Years_Cleaned.csv` | Dataset after exact duplicate removal |
 | `Fashion_Retail_Analysis.ipynb` | Data quality audit and EDA notebook |
 
-The original dataset contains 20,418 rows and 12 columns.
+After removing 278 exact duplicate rows, the cleaned dataset contains 20,140 rows.
 
-After removing duplicate records, the cleaned dataset contains 20,140 rows.
+## 5. Data Quality Audit
 
-## 5. Data Quality Checks
+The notebook examines:
 
-The following checks were performed:
+- Missing values.
+- Exact duplicate records and duplicate removal.
+- Numerical values and review ratings.
+- Date consistency.
+- Financial consistency.
+- Potential outliers using the IQR method.
+- High-revenue transactions and their distribution.
 
-- Missing value analysis.
-- Duplicate record identification and removal.
-- Numerical data validation.
-- Review rating analysis.
-- Date validation.
-- Financial consistency checks.
-- Outlier detection using the IQR method.
-- High-revenue transaction analysis.
+### Key data quality findings
 
-### Key Data Quality Findings
-
-- 278 duplicate records were identified and removed.
+- 278 exact duplicate rows were removed.
 - No missing values were found in the dataset.
-- No negative values were identified in the main numerical fields checked.
-- 1,923 records contained zero review ratings.
-- Financial calculations showed small rounding differences of up to £1 in some records.
-- Potential high-value transactions were investigated and retained for analysis.
+- No negative values were found in the main numerical fields checked.
+- 1,923 records had a review rating of zero.
+- Some financial calculations differed by up to £1, consistent with rounding differences.
+- Potential high-value transactions were investigated and retained rather than automatically removed.
 
 ## 6. Exploratory Data Analysis
 
-The EDA covered:
+The EDA includes:
 
 - Key business metrics.
-- Revenue by category.
-- Profit by category.
+- Revenue and profit by category.
 - Top 10 most purchased products.
 - Payment method analysis.
-- Monthly revenue trends.
-- Yearly revenue analysis.
+- Monthly and yearly revenue trends.
 - Review rating analysis.
 
-## 7. Key Business Insights
+## 7. Visualisations
 
-- Clothing generated the highest revenue and profit among the product categories.
+The following charts are generated from the notebook:
+
+### Revenue by Category
+![Revenue by Category](images/revenue-by-category.png)
+
+### Profit by Category
+![Profit by Category](images/profit-by-category.png)
+
+### Top 10 Products
+![Top 10 Products](images/top-10-products.png)
+
+### Payment Method Analysis
+![Payment Method Analysis](images/payment-method-analysis.png)
+
+### Monthly Revenue Trend
+![Monthly Revenue Trend](images/monthly-revenue-trend.png)
+
+### Yearly Revenue Analysis
+![Yearly Revenue Analysis](images/yearly-revenue-analysis.png)
+
+### Review Rating Analysis
+![Review Rating Analysis](images/review-rating-analysis.png)
+
+## 8. Key Business Insights
+
+Within this simulated dataset:
+
+- Clothing generated the highest revenue and profit among product categories.
 - Belt was the most frequently purchased product.
 - Credit Card was the most commonly used payment method.
 - November 2024 recorded the highest monthly revenue.
 - 2024 recorded the highest yearly revenue.
 - The average review rating was approximately 2.71.
 
-These findings describe the simulated dataset and do not represent actual retail business performance.
+These are observations about the generated dataset, not evidence of real-world retail behaviour or performance.
 
-## 8. Project Structure
+## 9. Project Structure
 
 ```text
 Fashion-Retail-Data-Analysis/
-│
 ├── Fashion_Retail_Analysis.ipynb
 ├── Fashion_Retail_3Years.csv
 ├── Fashion_Retail_3Years_Cleaned.csv
-└── README.md
+├── README.md
+└── images/
+    ├── revenue-by-category.png
+    ├── profit-by-category.png
+    ├── top-10-products.png
+    ├── payment-method-analysis.png
+    ├── monthly-revenue-trend.png
+    ├── yearly-revenue-analysis.png
+    └── review-rating-analysis.png
 ```
 
-## 9. How to Run the Project
+## 10. How to Run the Project
 
 1. Clone or download this repository.
-2. Install the required Python libraries:
+2. Install the required libraries:
 
 ```bash
 pip install pandas numpy matplotlib seaborn jupyter
 ```
 
 3. Open `Fashion_Retail_Analysis.ipynb` in Jupyter Notebook or VS Code.
-4. Run all notebook cells to reproduce the analysis.
+4. Run the notebook cells from top to bottom.
 
-## 10. Conclusion
+## 11. Conclusion
 
-This project demonstrates a practical data analyst workflow, from inspecting raw data and identifying quality issues to cleaning data, performing exploratory analysis, and communicating business findings.
+This project demonstrates a practical data analyst workflow: inspecting raw data, identifying and addressing data quality issues, validating fields, performing exploratory analysis, and communicating findings through visualisations.
 
-It provides hands-on experience with Python-based data cleaning, validation, analysis, and visualisation.
+**Limitation:** The dataset is simulated. The patterns and findings are intended to demonstrate the analysis process and should not be treated as actual retail business results.
